@@ -40,6 +40,11 @@ Python 3.12 with pandas, NumPy, SciPy, pyarrow and Matplotlib.
 
 Raw FAERS files, reduced case-level parquet files, report-level extracts and any list of FAERS primaryid/caseid values (including the per-report time-to-onset values and the case-level listing used for the supplement) are not redistributed; they can be regenerated from the public FDA files with the code above. Manuscript drafts and correspondence are not included.
 
+## Changelog
+
+- **v1.1 (28 November 2026):** corrected the age of the diabetic ketoacidosis case report (`dka2026`; Mustafa et al., JCEM Case Rep 2026, doi:10.1210/jcemcr/luag198, PMID 42488375) in `review_extraction/stream1_cases.csv`, `outputs/review_results.json` and the extraction record in `code/lonapeg/12_review_synthesis.py`. v1.0 gave "10 y 10 mo", which is the patient's age at tumour diagnosis; the full text states he was 13 years old when lonapegsomatropin was started. The field now reads "13 y at lonapegsomatropin start (10 y 10 mo at tumour diagnosis), male". No other data, aggregate outputs, figures or code changed; no reported number depends on this field.
+- **v1.0 (23 November 2026):** initial release.
+
 ## Licence
 
 Code (`code/`): MIT. Data, outputs and documentation: CC BY 4.0. See `LICENSE`.

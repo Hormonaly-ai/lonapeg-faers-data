@@ -53,7 +53,7 @@ T2 = [
 ]
 t2 = pd.DataFrame(T2); t2.to_csv(f'{RV}/extraction/stream2_trials.csv', index=False)
 T1 = [
- dict(ref='dka2026', country='USA', age_sex='10 y 10 mo, male', indication='GHD after suprasellar germ cell tumour (chemotherapy, craniospinal irradiation); central hypothyroidism, adrenal insufficiency, AVP deficiency; obesity (BMI 35.3)',
+ dict(ref='dka2026', country='USA', age_sex='13 y at lonapegsomatropin start (10 y 10 mo at tumour diagnosis), male', indication='GHD after suprasellar germ cell tumour (chemotherapy, craniospinal irradiation); central hypothyroidism, adrenal insufficiency, AVP deficiency; obesity (BMI 35.3)',
       dose='0.23 mg/kg/week', event='Diabetic ketoacidosis (glucose 333 mg/dL, bicarbonate 6 mmol/L; autoantibodies negative; C-peptide 26.6 ng/mL; IGF-1 333 ng/mL)', latency='first dose; vomiting day 3, DKA day 4',
       cofactors='stress-dose hydrocortisone for vomiting; aripiprazole; obesity; maternal type 2 diabetes', dechallenge='GH stopped; normoglycaemic thereafter', rechallenge='No', outcome='Recovered', naranjo='4 (possible)', jbi='7/8 yes'),
  dict(ref='sat216', country='USA (single paediatric centre)', age_sex='7 patients, mean 8.2 y (4.9-13.8), 6 male', indication='GHD (3 treatment-naive, 4 switched from daily GH)', dose='NR', event='lipoatrophy 3; marked behavioural change 1; hypersensitivity 3 (oedema, rash, pruritus), 2 systemic requiring urgent care',
